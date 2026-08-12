@@ -1,14 +1,45 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Blog dos Macacos 🐒</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-    <h1> titulo do blog </h1>
-    <p> breve textio sobre o blog </p>
-</header>
+
+    <header>
+        <h1>Mundo dos Macacos</h1>
+        <p>Tudo sobre as espécies mais incríveis do reino animal!</p>
+    </header>
+
+    <main class="container">
+        <article class="post">
+            <span class="category">Espécies</span>
+            <h2>O Fascinante Macaco-Prego</h2>
+            <p class="post-date">Publicado em 12 de Agosto de 2026</p>
+            
+            <img class="post-image" src="https://images.unsplash.com/photo-1540573133985-778788177675?auto=format&fit=crop&w=800&q=80" alt="Foto de um macaco no galho">
+            
+            <p class="post-content">
+                Os macacos-prego são conhecidos por sua alta inteligência e habilidade de usar ferramentas no dia a dia, 
+                como pedras para quebrar nozes e galhos para capturar insetos. Eles vivem em florestas da América do Sul e possuem hábitos bastante sociais!
+            </p>
+
+            <div class="actions">
+                <button id="likeBtn" class="like-btn">
+                    <span class="heart-icon">❤️</span> 
+                    <span id="btnText">Curtir</span>
+                </button>
+                <span class="like-count"><strong id="likesCount">0</strong> curtidas</span>
+            </div>
+        </article>
+    </main>
+
+    <footer>
+        <p>Blog dos Macacos &copy; 2026 - Hospedado no GitHub Pages</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
