@@ -3,41 +3,66 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Blog dos Macacos 🐒</title>
+    <title>Mundo dos Macacos 🐒 | O Fascinante Macaco-Prego</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <h1>Mundo dos Macacos</h1>
-        <p>Tudo sobre as espécies mais incríveis do reino animal!</p>
+    <header class="main-header">
+        <div class="header-container">
+            <h1>Mundo dos Macacos 🐒</h1>
+            <p>Descubra tudo sobre as espécies mais inteligentes e divertidas do reino animal!</p>
+        </div>
     </header>
 
     <main class="container">
         <article class="post">
-            <span class="category">Espécies</span>
-            <h2>O Fascinante Macaco-Prego</h2>
-            <p class="post-date">Publicado em 12 de Agosto de 2026</p>
+            <header class="post-header">
+                <span class="category">Espécies da Floresta</span>
+                <h2>O Fascinante e Inteligente Macaco-Prego</h2>
+                <div class="post-meta">
+                    <time datetime="2026-08-12" class="post-date">📅 Publicado em 12 de Agosto de 2026</time>
+                    <span class="read-time">⏱️ Leitura de 2 min</span>
+                </div>
+            </header>
             
-            <img class="post-image" src="https://images.unsplash.com/photo-1540573133985-778788177675?auto=format&fit=crop&w=800&q=80" alt="Foto de um macaco no galho">
-            
-            <p class="post-content">
-                Os macacos-prego são conhecidos por sua alta inteligência e habilidade de usar ferramentas no dia a dia, 
-                como pedras para quebrar nozes e galhos para capturar insetos. Eles vivem em florestas da América do Sul e possuem hábitos bastante sociais!
-            </p>
-
-            <div class="actions">
-                <button id="likeBtn" class="like-btn">
-                    <span class="heart-icon">❤️</span> 
-                    <span id="btnText">Curtir</span>
-                </button>
-                <span class="like-count"><strong id="likesCount">0</strong> curtidas</span>
+            <div class="post-media">
+                <img class="post-image" src="https://storage.googleapis.com/frenzy-images/2026/08/generated_image_20260828_121109.png" alt="Desenho cartoon de um macaco simpático na floresta segurando uma banana">
+                <p class="image-caption">Ilustração: O carismático macaco-prego em seu ambiente natural.</p>
             </div>
+            
+            <section class="post-content">
+                <p>
+                    Os <strong>macacos-prego</strong> são amplamente reconhecidos por sua impressionante inteligência e capacidade de adaptação. Habitantes nativos das florestas da América do Sul, esses primatas se destacam pelo uso avançado de ferramentas no dia a dia — uma habilidade rara no mundo animal.
+                </p>
+
+                <h3>Habilidades e Comportamento</h3>
+                <p>
+                    Eles usam pedras pesadas como martelos e troncos como bigornas para quebrar nozes e sementes duras. Além disso, utilizam gravetos para retirar insetos do interior de árvores e se organizam em grupos sociais complexos e cooperativos.
+                </p>
+
+                <div class="facts-box">
+                    💡 <strong>Curiosidade:</strong> A cauda do macaco-prego é preênsil, funcionando quase como uma "quinta mão" para ajudar na locomoção entre os galhos altos!
+                </div>
+            </section>
+
+            <footer class="post-footer">
+                <div class="actions">
+                    <button id="likeBtn" class="like-btn" aria-label="Curtir esta publicação">
+                        <span class="heart-icon" aria-hidden="true">❤️</span> 
+                        <span id="btnText">Curtir</span>
+                    </button>
+                    <span class="like-count"><strong id="likesCount">0</strong> pessoas curtiram isso</span>
+                </div>
+            </footer>
         </article>
     </main>
 
-    <footer>
-        <p>Blog dos Macacos &copy; 2026 - Hospedado no GitHub Pages</p>
+    <footer class="main-footer">
+        <div class="footer-container">
+            <p>&copy; 2026 Blog dos Macacos. Todos os direitos reservados.</p>
+            <p><small>Hospedado com carinho no GitHub Pages 🚀</small></p>
+        </div>
     </footer>
 
     <script src="script.js"></script>
